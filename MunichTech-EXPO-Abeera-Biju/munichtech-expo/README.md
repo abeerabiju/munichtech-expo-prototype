@@ -11,7 +11,7 @@ enhancement, edition-aware theming throughout.
 
 ---
 
-## 1 · Run it locally (2 minutes)
+## 1 · Run it locally 
 
 ### Option A — PHP built-in server (fastest)
 
