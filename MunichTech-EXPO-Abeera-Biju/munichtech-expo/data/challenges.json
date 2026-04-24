@@ -1,0 +1,8 @@
+[
+  { "id": "ch-001", "company": "BMW Group",       "title": "Real-time defect classification on the paint line", "sector": "Industrial AI", "edition": "2026", "prize": "€10,000 + pilot", "participants": "Students & Startups" },
+  { "id": "ch-002", "company": "Munich Re",       "title": "Climate-risk microdata for alpine insurance",      "sector": "Insurtech",     "edition": "2026", "prize": "€7,500 + pilot",  "participants": "Students & Startups" },
+  { "id": "ch-003", "company": "Deutsche Bahn",   "title": "Passenger flow optimisation in mid-size stations", "sector": "Mobility",      "edition": "2026", "prize": "€5,000",          "participants": "Students" },
+  { "id": "ch-004", "company": "Stadt München",   "title": "Citizen-facing permit assistant (LLM)",           "sector": "GovTech",       "edition": "2026", "prize": "€5,000 + procurement pipeline", "participants": "Students & Startups" },
+  { "id": "ch-005", "company": "Allianz X",       "title": "Fraud detection for travel-insurance chatbots",   "sector": "Insurtech",     "edition": "2027", "prize": "€25,000 + partnership",   "participants": "Startups" },
+  { "id": "ch-006", "company": "SAP Labs",        "title": "AI agents for SMB workflow automation",           "sector": "Applied AI",    "edition": "2027", "prize": "€30,000 + partnership",   "participants": "Startups" }
+]

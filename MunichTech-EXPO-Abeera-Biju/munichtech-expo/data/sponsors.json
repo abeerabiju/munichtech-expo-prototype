@@ -1,0 +1,55 @@
+{
+  "2026": {
+    "tiers": [
+      { "code": "headline", "label": "Headline Partner", "price": "€5,000", "seats": 1, "perks": ["Logo on all materials", "2 speaker slots", "Branded hackathon prize", "10 passes"], "taken": 0 },
+      { "code": "local",    "label": "Local Sponsor",    "price": "€2,500", "seats": 4, "perks": ["Logo on site", "1 talk slot", "Booth space", "6 passes"], "taken": 2 },
+      { "code": "session",  "label": "Session / Small Talk Partner", "price": "€1,500", "seats": 6, "perks": ["Branded session", "3 passes"], "taken": 3 },
+      { "code": "hackathon","label": "Hackathon Support Partner",    "price": "€1,000", "seats": 8, "perks": ["Submit 1 challenge", "Mentor slots", "4 passes"], "taken": 5 },
+      { "code": "community","label": "Community Partner", "price": "€500", "seats": 20, "perks": ["Logo on site", "2 passes"], "taken": 11 }
+    ],
+    "confirmed": [
+      { "name": "UnternehmerTUM", "tier": "headline" },
+      { "name": "TUM Venture Labs", "tier": "local" },
+      { "name": "XPRENEURS", "tier": "local" },
+      { "name": "Bits & Pretzels Network", "tier": "session" },
+      { "name": "Munich Urban Colab", "tier": "community" },
+      { "name": "Munich Re Digital", "tier": "hackathon" },
+      { "name": "Stadt München Digitalreferat", "tier": "community" },
+      { "name": "Werk1", "tier": "community" },
+      { "name": "Gründerzentrum Garching", "tier": "hackathon" },
+      { "name": "Isar Aerospace Open Lab", "tier": "session" }
+    ]
+  },
+  "2027": {
+    "tiers": [
+      { "code": "gold",      "label": "Gold Sponsor",           "price": "€45,000", "seats": 3,  "perks": ["Main stage keynote", "Premium booth (6×6m)", "30 VIP passes", "Track branding"], "taken": 1 },
+      { "code": "silver",    "label": "Silver Sponsor",         "price": "€25,000", "seats": 6,  "perks": ["Talk slot", "Booth (4×4m)", "18 passes"], "taken": 3 },
+      { "code": "track",     "label": "Track Sponsor",          "price": "€20,000", "seats": 5,  "perks": ["Named track", "Panel slot", "Branded track lounge", "12 passes"], "taken": 2 },
+      { "code": "hackathon", "label": "Hackathon Sponsor",      "price": "€15,000", "seats": 4,  "perks": ["Own challenge", "Jury seat", "Mentor team", "10 passes"], "taken": 2 },
+      { "code": "research",  "label": "Research Track Sponsor", "price": "€12,000", "seats": 3,  "perks": ["Research stage branding", "Poster session partner"], "taken": 1 },
+      { "code": "bronze",    "label": "Bronze Sponsor",         "price": "€12,000", "seats": 10, "perks": ["Booth (3×3m)", "8 passes"], "taken": 4 },
+      { "code": "talent",    "label": "Talent Hub Sponsor",     "price": "€10,000", "seats": 4,  "perks": ["Hiring booth + branded interview pods"], "taken": 1 },
+      { "code": "workshop",  "label": "Workshop Sponsor",       "price": "€8,000",  "seats": 8,  "perks": ["90-min workshop slot", "Workshop attendee list"], "taken": 3 },
+      { "code": "startup",   "label": "Startup Support Partner", "price": "€7,500", "seats": 5,  "perks": ["Startup stage branding", "10 startup pass subsidies"], "taken": 2 }
+    ],
+    "confirmed": [
+      { "name": "Siemens", "tier": "gold" },
+      { "name": "BMW Group", "tier": "silver" },
+      { "name": "SAP Labs", "tier": "silver" },
+      { "name": "Deutsche Bahn", "tier": "silver" },
+      { "name": "Allianz X", "tier": "track" },
+      { "name": "Celonis", "tier": "track" },
+      { "name": "Infineon", "tier": "bronze" },
+      { "name": "Fraunhofer IKS", "tier": "research" },
+      { "name": "TUM", "tier": "research" },
+      { "name": "Speedinvest", "tier": "hackathon" },
+      { "name": "Earlybird", "tier": "hackathon" },
+      { "name": "UnternehmerTUM", "tier": "bronze" },
+      { "name": "Stadt München", "tier": "bronze" },
+      { "name": "AWS", "tier": "workshop" },
+      { "name": "Google Cloud Munich", "tier": "workshop" },
+      { "name": "StepStone", "tier": "talent" },
+      { "name": "XING", "tier": "talent" }
+    ]
+  }
+}

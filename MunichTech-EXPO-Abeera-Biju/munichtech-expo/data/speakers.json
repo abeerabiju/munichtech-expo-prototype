@@ -1,0 +1,134 @@
+[
+  {
+    "id": "kn-01",
+    "name": "Dr. Lena Brauer",
+    "title": "Director of Applied AI",
+    "org": "Fraunhofer IKS",
+    "year": "2027",
+    "track": "AI & Safety",
+    "topic": "Safety cases for industrial AI: what actually ships",
+    "session": "Main Stage · Day 1 · 10:20",
+    "bio": "Leads applied AI safety programs with automotive and medtech partners across the DACH region."
+  },
+  {
+    "id": "kn-02",
+    "name": "Matías Ortega",
+    "title": "Co-founder & CTO",
+    "org": "Northway Robotics",
+    "year": "2027",
+    "track": "Robotics",
+    "topic": "Warehouse automation past the demo video",
+    "session": "Expo Stage · Day 2 · 14:00",
+    "bio": "Built one of Europe's fastest-scaling robotics deployment stacks after stints at Siemens and Nuro."
+  },
+  {
+    "id": "kn-03",
+    "name": "Prof. Aylin Kaya",
+    "title": "Professor of Quantum Information",
+    "org": "TU München",
+    "year": "2027",
+    "track": "Deep Tech",
+    "topic": "Why the next decade of quantum is boring (and that's good)",
+    "session": "Research Track · Day 2 · 11:10",
+    "bio": "Principal investigator on the Munich Quantum Valley initiative."
+  },
+  {
+    "id": "kn-04",
+    "name": "Jonas Reiter",
+    "title": "GP",
+    "org": "Speedinvest",
+    "year": "2027",
+    "track": "Investor Track",
+    "topic": "What European seed actually funds in 2027",
+    "session": "Investor Stage · Day 1 · 16:30",
+    "bio": "Leads DACH deep-tech investments. Has backed 40+ European founders."
+  },
+  {
+    "id": "kn-05",
+    "name": "Dr. Emeka Okafor",
+    "title": "Chief Scientist",
+    "org": "Helsing",
+    "year": "2027",
+    "track": "Dual-use",
+    "topic": "Dual-use AI: the European thesis",
+    "session": "Main Stage · Day 2 · 09:30",
+    "bio": "Background in adversarial ML and defence-grade systems."
+  },
+  {
+    "id": "kn-06",
+    "name": "Sophie Grün",
+    "title": "Head of Climate Programs",
+    "org": "UnternehmerTUM",
+    "year": "2026",
+    "track": "Climate",
+    "topic": "Climate hardware needs sharper hackathons",
+    "session": "Keynote · Day 1 · 11:00",
+    "bio": "Runs Munich's largest climate-tech founder cohort."
+  },
+  {
+    "id": "kn-07",
+    "name": "Ravi Shankar",
+    "title": "Engineering Director",
+    "org": "Celonis",
+    "year": "2026",
+    "track": "Applied AI",
+    "topic": "Process intelligence for small teams",
+    "session": "Talks Stage · Day 1 · 15:00",
+    "bio": "Scaled Celonis infra in early years, now mentors Munich startups."
+  },
+  {
+    "id": "kn-08",
+    "name": "Dr. Clara Weissmann",
+    "title": "Lead Researcher",
+    "org": "Max Planck Institute",
+    "year": "2027",
+    "track": "Biotech",
+    "topic": "AI-discovered biologics in clinical context",
+    "session": "Research Track · Day 3 · 10:00",
+    "bio": "Published extensively on generative models for protein design."
+  },
+  {
+    "id": "kn-09",
+    "name": "Tariq Al-Hassan",
+    "title": "Founder",
+    "org": "Loop Mobility",
+    "year": "2026",
+    "track": "Mobility",
+    "topic": "Hackathon to product in six months",
+    "session": "Startup Stage · Day 2 · 10:30",
+    "bio": "2024 MunichTech hackathon winner; now raised a Seed round from Earlybird."
+  },
+  {
+    "id": "kn-10",
+    "name": "Ingrid Møller",
+    "title": "Partner",
+    "org": "Northzone",
+    "year": "2027",
+    "track": "Investor Track",
+    "topic": "Series A in a flat European market",
+    "session": "Investor Stage · Day 2 · 13:00",
+    "bio": "Led investments in Klarna, Spotify, Trustpilot. Nordic→DACH focus now."
+  },
+  {
+    "id": "kn-11",
+    "name": "Dr. Wei Chen",
+    "title": "Founder",
+    "org": "Ostic Semiconductors",
+    "year": "2027",
+    "track": "Hardware",
+    "topic": "Fabless chip startups in Europe",
+    "session": "Main Stage · Day 3 · 14:45",
+    "bio": "TSMC veteran. Building EU sovereign chip capacity from Munich."
+  },
+  {
+    "id": "kn-12",
+    "name": "Amina Osei",
+    "title": "Staff Engineer",
+    "org": "BMW Group",
+    "year": "2026",
+    "track": "Industrial AI",
+    "topic": "Edge AI at the assembly line",
+    "session": "Talks Stage · Day 2 · 11:45",
+    "bio": "Leads applied ML teams at BMW's Munich R&D."
+  }
+]

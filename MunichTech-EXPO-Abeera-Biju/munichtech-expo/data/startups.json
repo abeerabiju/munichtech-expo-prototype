@@ -1,0 +1,14 @@
+[
+  { "name": "Loop Mobility",       "sector": "Mobility",    "stage": "Seed",     "city": "Munich",    "blurb": "Micro-mobility grid that auto-balances fleets in dense districts.", "year": "2026" },
+  { "name": "Synaptrix",           "sector": "Applied AI",  "stage": "Pre-seed", "city": "Berlin",    "blurb": "LLM evaluation infrastructure for regulated European deployments.", "year": "2027" },
+  { "name": "Protein Forge",       "sector": "Biotech",     "stage": "Seed",     "city": "Heidelberg","blurb": "Generative design for stable therapeutic proteins.", "year": "2027" },
+  { "name": "Ostic Semiconductors","sector": "Hardware",    "stage": "Series A", "city": "Munich",    "blurb": "Fabless RISC-V accelerators for edge AI workloads.", "year": "2027" },
+  { "name": "Gletsch",             "sector": "ClimateTech", "stage": "Pre-seed", "city": "Zürich",    "blurb": "Glacial meltwater monitoring for hydropower grids.", "year": "2026" },
+  { "name": "Kontor",              "sector": "B2B SaaS",    "stage": "Seed",     "city": "Hamburg",   "blurb": "Back-office autopilot for small European logistics firms.", "year": "2027" },
+  { "name": "Steelroot",           "sector": "Industrial",  "stage": "Series A", "city": "Linz",      "blurb": "Predictive maintenance for heat-treatment lines.", "year": "2027" },
+  { "name": "Dokter",              "sector": "HealthTech",  "stage": "Seed",     "city": "Amsterdam", "blurb": "AI triage for GP waiting rooms across the DACH region.", "year": "2027" },
+  { "name": "Veldt",               "sector": "Agritech",    "stage": "Pre-seed", "city": "Eindhoven", "blurb": "Open-source soil sensors for smallholder orchards.", "year": "2026" },
+  { "name": "Quillax",             "sector": "LegalTech",   "stage": "Seed",     "city": "Paris",     "blurb": "Contract workflow for pan-European SaaS sellers.", "year": "2027" },
+  { "name": "Korrekt",             "sector": "Fintech",     "stage": "Pre-seed", "city": "Vienna",    "blurb": "Embedded finance for B2B marketplaces.", "year": "2026" },
+  { "name": "Morgenstern",         "sector": "Energy",      "stage": "Seed",     "city": "Stuttgart", "blurb": "Grid-edge balancing for community solar.", "year": "2027" }
+]

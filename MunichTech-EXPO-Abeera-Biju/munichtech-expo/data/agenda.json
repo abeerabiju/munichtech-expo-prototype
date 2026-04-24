@@ -1,0 +1,79 @@
+[
+  {
+    "year": "2026",
+    "day": 1,
+    "date": "20 Sept 2026",
+    "label": "Hackathon Kickoff · Selected Talks",
+    "sessions": [
+      { "time": "08:30", "title": "Registration · Coffee · Team matching", "who": "All attendees", "track": "community", "speaker": null },
+      { "time": "09:30", "title": "Welcome — why a smaller edition", "who": "MunichTech EXPO team", "track": "opening", "speaker": null },
+      { "time": "10:15", "title": "Challenge brief · 6 sponsor problems revealed", "who": "Corporate partners", "track": "hackathon", "speaker": null },
+      { "time": "11:00", "title": "Keynote: Climate hardware needs sharper hackathons", "who": "Sophie Grün · UnternehmerTUM", "track": "keynote", "speaker": "kn-06" },
+      { "time": "12:00", "title": "Hack officially begins", "who": "All teams", "track": "hackathon", "speaker": null },
+      { "time": "15:00", "title": "Talk · Process intelligence for small teams", "who": "Ravi Shankar · Celonis", "track": "talk", "speaker": "kn-07" },
+      { "time": "18:00", "title": "Dinner & founders mixer", "who": "All attendees", "track": "community", "speaker": null },
+      { "time": "22:00", "title": "Mentor drop-ins · until 02:00", "who": "Rotating mentors", "track": "hackathon", "speaker": null }
+    ]
+  },
+  {
+    "year": "2026",
+    "day": 2,
+    "date": "21 Sept 2026",
+    "label": "Demo Day · Talks · Community Night",
+    "sessions": [
+      { "time": "09:00", "title": "Breakfast · Final 3h of hacking", "who": "All teams", "track": "hackathon", "speaker": null },
+      { "time": "10:30", "title": "Talk · Hackathon to product in six months", "who": "Tariq Al-Hassan · Loop Mobility", "track": "startup", "speaker": "kn-09" },
+      { "time": "11:45", "title": "Talk · Edge AI at the assembly line", "who": "Amina Osei · BMW Group", "track": "talk", "speaker": "kn-12" },
+      { "time": "13:00", "title": "Team submissions close", "who": "All teams", "track": "hackathon", "speaker": null },
+      { "time": "14:00", "title": "Demo Day — 12 teams, 3 minutes each", "who": "Finalists", "track": "hackathon", "speaker": null },
+      { "time": "16:30", "title": "Awards & prize announcements", "who": "Jury panel", "track": "hackathon", "speaker": null },
+      { "time": "17:30", "title": "Closing words + save-the-date for 2027", "who": "MunichTech EXPO team", "track": "closing", "speaker": null },
+      { "time": "18:30", "title": "Community night · Biergarten meetup", "who": "Everyone", "track": "community", "speaker": null }
+    ]
+  },
+  {
+    "year": "2027",
+    "day": 1,
+    "date": "3 March 2027",
+    "label": "Opening · Main Stage · Investor Day",
+    "sessions": [
+      { "time": "08:00", "title": "Doors · badges · expo floor opens", "who": "All passholders", "track": "general", "speaker": null },
+      { "time": "09:30", "title": "Opening keynote · The European innovation thesis", "who": "MunichTech EXPO + TUM leadership", "track": "opening", "speaker": null },
+      { "time": "10:20", "title": "Safety cases for industrial AI", "who": "Dr. Lena Brauer · Fraunhofer IKS", "track": "ai", "speaker": "kn-01" },
+      { "time": "11:15", "title": "Startup Stage opens · 30 demo slots across the day", "who": "Exhibiting startups", "track": "startup", "speaker": null },
+      { "time": "13:00", "title": "Investor lunch · closed-door matchmaking", "who": "Investor & VIP passes", "track": "investor", "speaker": null },
+      { "time": "14:30", "title": "Talent Hub: speed-interviewing begins", "who": "Hiring partners + talent passes", "track": "talent", "speaker": null },
+      { "time": "16:30", "title": "Investor panel · What European seed actually funds", "who": "Jonas Reiter · Speedinvest", "track": "investor", "speaker": "kn-04" },
+      { "time": "19:00", "title": "Opening night · Sponsor reception", "who": "Passholders + sponsors", "track": "social", "speaker": null }
+    ]
+  },
+  {
+    "year": "2027",
+    "day": 2,
+    "date": "4 March 2027",
+    "label": "Research · Expo · Deep Tech",
+    "sessions": [
+      { "time": "09:30", "title": "Dual-use AI: the European thesis", "who": "Dr. Emeka Okafor · Helsing", "track": "ai", "speaker": "kn-05" },
+      { "time": "11:10", "title": "Why the next decade of quantum is boring", "who": "Prof. Aylin Kaya · TU München", "track": "research", "speaker": "kn-03" },
+      { "time": "13:00", "title": "Series A in a flat European market", "who": "Ingrid Møller · Northzone", "track": "investor", "speaker": "kn-10" },
+      { "time": "14:00", "title": "Warehouse automation past the demo video", "who": "Matías Ortega · Northway Robotics", "track": "robotics", "speaker": "kn-02" },
+      { "time": "15:30", "title": "Research poster session · 80+ posters", "who": "Research track", "track": "research", "speaker": null },
+      { "time": "17:00", "title": "Exhibitor hour · deep dive with 40+ booths", "who": "All passholders", "track": "expo", "speaker": null },
+      { "time": "20:00", "title": "Deep Tech Dinner (invite-only)", "who": "VIP + Investor passes", "track": "social", "speaker": null }
+    ]
+  },
+  {
+    "year": "2027",
+    "day": 3,
+    "date": "5 March 2027",
+    "label": "Biotech · Hardware · Closing",
+    "sessions": [
+      { "time": "10:00", "title": "AI-discovered biologics in clinical context", "who": "Dr. Clara Weissmann · Max Planck Institute", "track": "biotech", "speaker": "kn-08" },
+      { "time": "11:30", "title": "Workshop · Go-to-market for technical founders", "who": "Workshop Sponsor", "track": "workshop", "speaker": null },
+      { "time": "14:45", "title": "Fabless chip startups in Europe", "who": "Dr. Wei Chen · Ostic Semiconductors", "track": "hardware", "speaker": "kn-11" },
+      { "time": "16:00", "title": "MunichTech Awards · startup, research, talent", "who": "All passholders", "track": "closing", "speaker": null },
+      { "time": "17:30", "title": "Closing keynote · Save-the-date 2028", "who": "MunichTech EXPO team", "track": "closing", "speaker": null },
+      { "time": "19:00", "title": "Closing party at Löwenbräukeller", "who": "All passholders", "track": "social", "speaker": null }
+    ]
+  }
+]
