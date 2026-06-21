@@ -194,4 +194,4 @@ with a PDO call. Templates don't change.
 
 ---
 
-Built in Munich (in spirit). Prototype by Abeera Biju.
+
